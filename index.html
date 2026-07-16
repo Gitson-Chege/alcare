@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ALCARE FARMERS REGISTRATION</title>
+
+        <style>
+            body{
+                background-color: black;
+                color: white;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+            }
+            .container{
+                width: 80%;
+                margin: auto;
+            }
+            h1{
+                text-align: center;
+                font-size: 50px;
+            }
+            p{
+                font-size: 20px;
+                font-style: italic;
+            }
+            image{
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+            }
+            fieldset{
+                margin-top: 20px;
+                padding: 20px;
+            }
+            label{
+                display: inline-block;
+                width: 180px;
+                margin-top: 15px;
+                font-size: 20px;
+                font-style: italic;
+            }
+            input,select{
+                padding: 8px;
+                width: 300px;
+            }
+            .buttons{
+                margin-top: 20px;
+            }
+            button{
+                padding: 10px 20px;
+                font-size: 18px;
+                margin-right: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>ALCARE FARMERS REGISTRATION</h1>
+            <marquee behaviour="scroll" direction="left" scrollamount="9">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wqDRCXXN41H0XhPO_4AXJ_a9EBQ4iwaBho5eIAvOYQ&s=10" alt="FARM LOGO">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS12bGxBGYjwNsopsvjW7Bn83PPOVQMIsXLpi4w-rQR7Q&s=10" alt="farm image 2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT54kjc_i-D8fmXIkPijdQJ1jB0_-0pHTcdtQJs5N85DA&s=10" alt="farm image 3">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_iHCvJbpJgLJVkDDC7V2CJGEwMBs72PC0oRbAcs75w&s=10" alt="farm image 4">
+            </marquee>
+            
+            <p>
+                THIS REGISTRATION FORM IS TO ALL FARMERS WITHIN THE COOPERATIVE SOCIETY IN ORDER TO KEEP ACCURATE RECORDS OF THEIR SUPPLIES.
+            </p>
+            <form>
+                <fieldset>
+                    <legend><h2>PERSONAL INFORMATION</h2></legend>
+
+                    <label>FIRST NAME:</label>
+                    <input type="text" required><br>
+
+                    <label>SURNAME:</label>
+                    <input type="text" required><br>
+
+                    <label>EMAIL:</label>
+                    <input type="email"><br>
+
+                    <label>TELEPHONE:</label>
+                    <input type="tel"><br>
+
+                    <label>DATE OF BIRTH:</label>
+                    <input type="date"><br><br>
+
+                    <label>GENDER:</label>
+
+                     <input type="radio" name="GENDER">MALE
+                     <input type="radio" name="GENDER">FEMALE
+                     <br><br>
+                     <label>PASSPPORT IMAGE:</label>
+                     <input type="file">
+                </fieldset>
+
+                <fieldset>
+                    <legend><h2>PRODUCE SUPPLIED</h2></legend>
+                    <label>MONTH OF SUPPLY</label>
+                    <select>
+                        <option>FEBRUARY</option>
+                        <option>MAY</option>
+                        <option>AUGUST</option>
+                        <option>DECEMBER</option>
+                    </select>
+                    <br><br>
+                    <input type="checkbox"> MAIZE<br><br>
+                    <input type="checkbox"> BEANS<br><br>
+                    <input type="checkbox"> POTATOES<br><br>
+                    <input type="checkbox"> TOMTAOES<br><br>
+                    <input type="checkbox"> CABBAGES
+                </fieldset>
+                <div class="buttons"></div>
+                <button type="submit">submit</button>
+                <button type="reset">reset</button>
+            </form>
+        </div>
+    </body>
+</html>
